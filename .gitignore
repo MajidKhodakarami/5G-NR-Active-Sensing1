@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated recordings
+recordings/
+
+# Operating system
+.DS_Store
+Thumbs.db
