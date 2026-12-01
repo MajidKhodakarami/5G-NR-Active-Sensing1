@@ -1,7 +1,17 @@
-# Generated input and output
-data/*.fc32
-results/*
-!results/.gitkeep
+# Ignore generated inputs except the fixed demonstration dataset
+/data/*.fc32
+!/data/pss_nid2_0_512.fc32
+!/data/pss_nid2_1_512.fc32
+!/data/pss_nid2_2_512.fc32
+!/data/pss_nid2_0_1024.fc32
+!/data/pss_nid2_1_1024.fc32
+!/data/pss_nid2_2_1024.fc32
+!/data/ch0_nr_reference_200ms_512.fc32
+!/data/ch1_nr_multitarget_echo_200ms_512.fc32
+!/data/ch0_nr_reference_200ms_1024.fc32
+!/data/ch1_nr_multitarget_echo_200ms_1024.fc32
+/results/*
+!/results/.gitkeep
 *.asv
 *.m~
 *.mex*

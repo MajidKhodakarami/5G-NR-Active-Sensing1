@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "5G NR Active Sensing"
+type: software
+authors:
+  - family-names: Khodakarami
+    given-names: Majid
+    affiliation: "Interdisciplinary Centre for Security, Reliability and Trust (SnT), University of Luxembourg"
+repository-code: "https://github.com/MajidKhodakarami/5G-NR-Active-Sensing1"
+keywords:
+  - 5G NR
+  - active sensing
+  - ISAC
+  - range-Doppler
+  - OFDM
+  - D-CLEAN

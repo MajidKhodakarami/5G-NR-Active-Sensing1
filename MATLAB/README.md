@@ -8,7 +8,7 @@ This repository is the **MATLAB offline implementation**. It does not control a 
 
 - MATLAB with modern graphics and table support (`tiledlayout`, `turbo`, `exportgraphics`, MAT v7.3, etc.). R2020b or newer is a reasonable starting point, but the exact minimum compatible release has not been established by runtime testing.
 - **5G Toolbox** is required for `generate_nr_pss_templates.m` and `simulate_nr_target_echoes.m`. The receiver and numerical self-tests are designed to use base MATLAB. No USRP or network connection is required to run the MATLAB receiver on existing data.
-- Sufficient free disk space and RAM. The two 200 ms IQ pairs occupy 147,456,000 bytes in total (about 141 MiB); generation, FFT work arrays and publication figures require additional memory and storage. The files are generated locally, not bundled in the source archive.
+- Sufficient free disk space and RAM. The two 200 ms IQ pairs occupy 147,456,000 bytes in total (about 141 MiB); generation, FFT work arrays and publication figures require additional memory and storage. The demonstration files can be distributed separately or tracked in `data/`; see the input-data README.
 
 Check the installation from the MATLAB Command Window:
 
@@ -34,13 +34,15 @@ Replace the example path with your actual path on Windows, Linux or macOS. Run t
 
 ## 3. Run a synthetic self-test first
 
+**Without 5G Toolbox:** if `data/` contains the six matching PSS templates and the four demonstration recording files, skip sections 4 and 5, select the sample rate in section 6 and run the receiver. See [input data](data/README.md).
+
 ```matlab
 run_self_tests
 ```
 
 The self-tests need no IQ recordings or 5G Toolbox. They check six CP-mode/sample-rate combinations, physical overlap, TDD masking, positive-delay linear correlation, direct-path cancellation, Doppler sign, exact column-FFT equivalence to a direct complex Fourier sum, and a deterministic CA-CFAR case. Successful execution prints PASS messages; an assertion stops execution if a check fails. These tests are not a full end-to-end simulation or a proof of measured radar performance.
 
-## 4. Generate the PSS templates
+## 4. Generate the PSS templates (optional with supplied inputs)
 
 ```matlab
 generate_nr_pss_templates
@@ -48,7 +50,7 @@ generate_nr_pss_templates
 
 This generates six unit-energy complex templates in `data/`: `pss_nid2_0_512.fc32`, `pss_nid2_1_512.fc32`, `pss_nid2_2_512.fc32`, and the corresponding three `_1024.fc32` files. The suffix is the **number of complex samples** in one template, not the file length in bytes. The generator starts from the first nonzero SSB waveform sample (PSS CP onset convention) and takes exactly `Nfft` samples; it is not the entire CP plus useful symbol. Files must contain 4,096 bytes for `_512` and 8,192 bytes for `_1024`. Match templates to the recording's NR configuration and sample rate.
 
-## 5. Generate a reference/target recording pair
+## 5. Generate a reference/target recording pair (optional with supplied inputs)
 
 ```matlab
 simulate_nr_target_echoes
@@ -227,4 +229,4 @@ Record the MATLAB/toolbox versions, exact input files or their hashes, target sc
 
 See `docs/MATLAB_5G_NR_Active_Sensing_User_Guide.pdf` for the detailed installation, mathematical derivations, processing diagrams, synchronization state machine, CLEAN flowchart and evaluation procedures. The 3GPP documents relevant to the waveform configuration are TS 38.211 (physical channels and modulation) and TS 38.104 (radio transmission and reception). The source code and guide do not by themselves establish compliance for every NR deployment.
 
-Before publishing publicly, add the license you intend to use, author/affiliation information, and a citation containing the final paper title, author list, venue, year and DOI when available. No license or publication identifiers have been invented in this documentation revision. Ensure you have permission to publish any measured recordings or externally sourced data. Generated `.fc32` files and result files are excluded by the supplied `.gitignore`.
+Before publishing publicly, add the license you intend to use, author/affiliation information, and a citation containing the final paper title, author list, venue, year and DOI when available. No license or publication identifiers have been invented in this documentation revision. Ensure you have permission to publish any measured recordings or externally sourced data. Arbitrary generated `.fc32` files and result files are excluded by `.gitignore`; the ten named demonstration inputs are explicitly permitted.
