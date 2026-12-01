@@ -1,0 +1,254 @@
+[
+  {
+    "file": "dsp/cmpDiagonalResponse.m",
+    "code_lines": 23,
+    "inline": 14,
+    "sections": 2,
+    "hash": "219ff21c582c816f363a178491149d51fd25d1091b9d4e93671728e9e74af9eb"
+  },
+  {
+    "file": "dsp/cmpRangeTaper.m",
+    "code_lines": 21,
+    "inline": 15,
+    "sections": 2,
+    "hash": "028ee7560643ab3fda4c7683f383bbfc97cf75bd0813e5d1c8f3e304e1b906f0"
+  },
+  {
+    "file": "dsp/cmpWaveformClean.m",
+    "code_lines": 30,
+    "inline": 25,
+    "sections": 2,
+    "hash": "c98795c1cf58fee4c89b25377721b5ef9fe8b10df5685d56e2c51aead5f4b319"
+  },
+  {
+    "file": "dsp/processCPIStages.m",
+    "code_lines": 106,
+    "inline": 8,
+    "sections": 10,
+    "hash": "1ea65c04e922c6694a1539e4ac3c2d93cd75f46b494a9d8e2a5bcbb2a57cd846"
+  },
+  {
+    "file": "dsp/radarColumnFFT.m",
+    "code_lines": 28,
+    "inline": 16,
+    "sections": 4,
+    "hash": "d9752d29e22dfdb65eab581fee901083232b1425123078de2b7659d15c750fad"
+  },
+  {
+    "file": "dsp/stage3SegmentSymbols.m",
+    "code_lines": 26,
+    "inline": 18,
+    "sections": 1,
+    "hash": "fa4c13f25fe46202fdbfc2a3fb06df034dc3e91e7c0be0d90fa1c583cda8a984"
+  },
+  {
+    "file": "dsp/stage4MaskAndSelect.m",
+    "code_lines": 46,
+    "inline": 27,
+    "sections": 3,
+    "hash": "649a5721b7553ee7dfd353bf247e20bc825f5f946cb94d95aa71d70a756f09df"
+  },
+  {
+    "file": "dsp/stage5CpiWideDirectPathLS.m",
+    "code_lines": 60,
+    "inline": 41,
+    "sections": 5,
+    "hash": "8397f76cb226f74dd2126757c9ffd737e94cb9f675308f870a5e65ad92720839"
+  },
+  {
+    "file": "dsp/stage6AllSymbolRangeCorrelation.m",
+    "code_lines": 98,
+    "inline": 69,
+    "sections": 5,
+    "hash": "b4fee3cf50084a51fc58289cf053a8e46f28f6703ab76d6d60254b871406f621"
+  },
+  {
+    "file": "dsp/stage7AllSymbolDoppler.m",
+    "code_lines": 43,
+    "inline": 23,
+    "sections": 3,
+    "hash": "ec6c333cfab8747f966219fc8a436dfacc8e1a1dab955f938dd72931083aca43"
+  },
+  {
+    "file": "dsp/stage7DopplerFFT.m",
+    "code_lines": 35,
+    "inline": 11,
+    "sections": 1,
+    "hash": "a2de196b5199a3c905ee143a76cb5b396b88b57174fe1da5c76fae094305a580"
+  },
+  {
+    "file": "evaluation/appendComparisonTable.m",
+    "code_lines": 4,
+    "inline": 2,
+    "sections": 1,
+    "hash": "3344109bec344a61a6f281130227b18aa9d797ee3ddf7169546db357e5cac6de"
+  },
+  {
+    "file": "evaluation/cmpCACFAR.m",
+    "code_lines": 15,
+    "inline": 12,
+    "sections": 2,
+    "hash": "fdf3b845190905ef78ee6cbe1a378ae594e1e02f7247c52abcc1350140e7fd8e"
+  },
+  {
+    "file": "evaluation/paperComparisonMetrics.m",
+    "code_lines": 78,
+    "inline": 19,
+    "sections": 3,
+    "hash": "f92bf48fd1e1a2bfee412695f6d916d0f7f56140203fffe265b687aae6afe4e0"
+  },
+  {
+    "file": "evaluation/runSensingComparisons.m",
+    "code_lines": 223,
+    "inline": 51,
+    "sections": 11,
+    "hash": "424664ba4222099b6338a3ddd09f0e782d4d8462db6e40cc4b5813b633435c82"
+  },
+  {
+    "file": "evaluation/summarizeComparison.m",
+    "code_lines": 21,
+    "inline": 3,
+    "sections": 1,
+    "hash": "5f8de0e5d2e080dbbffaaba8b12c046003965ecd0d83a16a28cf78cf6e7428f2"
+  },
+  {
+    "file": "generate_nr_pss_templates.m",
+    "code_lines": 78,
+    "inline": 36,
+    "sections": 4,
+    "hash": "8975c3bb2fef5b3cd66f00119c56470dded9d65fd389039eee904d2972dbe683"
+  },
+  {
+    "file": "internal/process_recordings.m",
+    "code_lines": 212,
+    "inline": 83,
+    "sections": 9,
+    "hash": "2f7055f82e8acf726fe3c3c69c595b1ff3e18208763ebb52bcddcd395b500804"
+  },
+  {
+    "file": "internal/report_sensing_results.m",
+    "code_lines": 111,
+    "inline": 20,
+    "sections": 4,
+    "hash": "6cdbca21aad0adec1b8df9b909196395ec20033d1fdbee0c64ed236b6e0c5595"
+  },
+  {
+    "file": "io/closeDualFiles.m",
+    "code_lines": 4,
+    "inline": 2,
+    "sections": 1,
+    "hash": "ebf8b3cde6f00d99e2c564580f01ae94cd47b89e2d8897243c3691dc7f17b9e4"
+  },
+  {
+    "file": "io/detectBestPSSBank.m",
+    "code_lines": 13,
+    "inline": 3,
+    "sections": 1,
+    "hash": "868ef10a8c15ddbd0042a1cfac858d7f07a4a624b057c9b1699d5f66518da735"
+  },
+  {
+    "file": "io/detectPSSBankForID.m",
+    "code_lines": 28,
+    "inline": 12,
+    "sections": 3,
+    "hash": "231878f63cdc9eb6beb1360b7689e2e3d4e22e8f4dce302c1463ebf00594ae69"
+  },
+  {
+    "file": "io/readPssTemplateFC32.m",
+    "code_lines": 12,
+    "inline": 7,
+    "sections": 1,
+    "hash": "a65819b12979ab2c4ff0242335c42f4efb3eeceb074765c8dafeca1db234aad0"
+  },
+  {
+    "file": "io/ringGet.m",
+    "code_lines": 13,
+    "inline": 6,
+    "sections": 1,
+    "hash": "623a26027bb09be91b38a9083816ad1ca4ea0c0674e0ac655f9f993a8264658a"
+  },
+  {
+    "file": "run_nr_active_sensing.m",
+    "code_lines": 21,
+    "inline": 14,
+    "sections": 1,
+    "hash": "14bd0ad7e1adc30909fbd632863d966a4053760e70a9ce864c05dce8cd73d59a"
+  },
+  {
+    "file": "run_self_tests.m",
+    "code_lines": 6,
+    "inline": 5,
+    "sections": 1,
+    "hash": "1f8f24c02cb709c33920b7738d049ab4734d6c4b4f386b1273aa2ffc7944efdd"
+  },
+  {
+    "file": "sensing_config.m",
+    "code_lines": 179,
+    "inline": 120,
+    "sections": 13,
+    "hash": "4a626cb56d9fde9f2615407387532906be056c2fd7b57a63e2a9fb2c952482c9"
+  },
+  {
+    "file": "simulate_nr_target_echoes.m",
+    "code_lines": 163,
+    "inline": 65,
+    "sections": 6,
+    "hash": "20167d1116daaf5c13bd0ebef97158f42ac6b22f3d29392d8592de5aa5261498"
+  },
+  {
+    "file": "tests/runComparisonSelfTest.m",
+    "code_lines": 48,
+    "inline": 13,
+    "sections": 2,
+    "hash": "210e1f79f4518978db7fbc108762ebef19640b5c843d0203bbdf4784f122b663"
+  },
+  {
+    "file": "tests/runRangeModeSelfTest.m",
+    "code_lines": 59,
+    "inline": 23,
+    "sections": 1,
+    "hash": "612766a3ffdd0e766ad831cf1744b2d62b6c028dc429e32c560e7ebef074ab94"
+  },
+  {
+    "file": "visualization/plotLegacyVsAllSymbols.m",
+    "code_lines": 44,
+    "inline": 2,
+    "sections": 1,
+    "hash": "38466fe4364e5c26ee47063275db24066f7de0989d1407b3a30fd77c75958325"
+  },
+  {
+    "file": "visualization/plotSensingComparisons.m",
+    "code_lines": 73,
+    "inline": 6,
+    "sections": 3,
+    "hash": "d2bb9239bff3e29998fb2866f82cd891cece06aa2c887e9846f78492270eb02d"
+  },
+  {
+    "file": "visualization/plotStage2Pss.m",
+    "code_lines": 16,
+    "inline": 1,
+    "sections": 1,
+    "hash": "734319c5fcbd4d75c969d69e19982075ddbacb1e7a0fe5e41ed3256b1764d964"
+  },
+  {
+    "file": "visualization/plotStage6AllSymbols.m",
+    "code_lines": 39,
+    "inline": 3,
+    "sections": 1,
+    "hash": "69d439cb1332e1742ecbdb63004379bb116d502956d42e89ddd5c037ea0e2397"
+  },
+  {
+    "file": "visualization/plotStage9Doppler.m",
+    "code_lines": 111,
+    "inline": 25,
+    "sections": 3,
+    "hash": "cf125d7be85262026fefab22cbe71c745d39b1a66b72f3ebcfd32ff6ad925724"
+  },
+  {
+    "file": "visualization/writePaperTable.m",
+    "code_lines": 35,
+    "inline": 5,
+    "sections": 1,
+    "hash": "6b7ff9056b891b703c3297066ea81125e2d1eb968ffb2552e3336b070de90fc4"
+  }
+]

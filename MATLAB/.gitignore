@@ -1,0 +1,7 @@
+# Generated input and output
+data/*.fc32
+results/*
+!results/.gitkeep
+*.asv
+*.m~
+*.mex*
