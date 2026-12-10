@@ -9,6 +9,12 @@ venv/
 # MATLAB
 *.asv
 *.m~
+
+# Ignore large IQ recordings
+#/MATLAB/data/moving_targets/*.sc16
+#/MATLAB/data/moving_targets/**/*.sc16
+MATLAB/data/moving_targets/
+
 slprj/
 codegen/
 
